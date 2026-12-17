@@ -14,3 +14,4 @@ img { width: 100%; height: 100%; position: absolute; object-fit: contain; }
 canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 main[data-close] { cursor: grab; }
 main[data-close]:active { cursor: grabbing; }
+canvas[hidden] { display: none !important; }
