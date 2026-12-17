@@ -1,5 +1,5 @@
 import { Viewport } from './viewport.js'
-import { Mosaic } from './mosaic.js'
+import { Mosaic } from './mosaic.js?v=4'
 
 const stage = document.querySelector('main')
 const image = new Image()
@@ -115,7 +115,7 @@ window.onkeydown = e => {
 window.onresize = resize
 resize()
 const [layout] = await Promise.all([
-  fetch('assets/layout.json').then(r=>r.json()), image.decode(), sheet.decode()
+  fetch('assets/layout.json?v=4').then(r=>r.json()), image.decode(), sheet.decode()
 ])
 scene = new Mosaic(stage,image,sheet,layout)
 resize()
