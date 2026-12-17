@@ -36,7 +36,8 @@ function paint() {
 }
 
 function open(x,y) {
-  const clamp = value => Math.max(0, Math.min(1, value))`n  origin = [clamp(.5+x/view.w),clamp(.5-y/view.h)]
+  const clamp = value => Math.max(0, Math.min(1, value))
+  origin = [clamp(.5+x/view.w),clamp(.5-y/view.h)]
   target = 1
   paint()
 }
@@ -118,5 +119,6 @@ const [layout] = await Promise.all([
 ])
 scene = new Mosaic(stage,image,sheet,layout)
 resize()
+
 
 
