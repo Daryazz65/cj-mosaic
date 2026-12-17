@@ -1,0 +1,16 @@
+body { margin: 0; background: #080808; overflow: hidden; }
+main {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  outline: none;
+  user-select: none;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+  cursor: zoom-in;
+}
+img { width: 100%; height: 100%; position: absolute; object-fit: contain; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+main[data-close] { cursor: grab; }
+main[data-close]:active { cursor: grabbing; }
